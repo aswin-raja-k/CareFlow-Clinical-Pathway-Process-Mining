@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CareFlow - protected source and working datasets
+sepsis_event_log.csv
+Sepsis Cases - Event Log.csv
+outputs/prepared_sepsis_event_log.csv
+outputs/prepared_sepsis_event_log_backup_20261105.csv
+outputs/run_20261105/prepared_sepsis_event_log.csv

@@ -29,6 +29,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: aswin-process-mining-dashboard
 
       - name: Upload dashboard
         uses: actions/upload-pages-artifact@v3
